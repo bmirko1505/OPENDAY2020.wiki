@@ -2,7 +2,7 @@
 
 ## Partecipanti e ruoli
 * **Mirko Barsotti**:    capo progetto / moderatore / grafico / programmatore
-* **Andrea grandieri**:  vice / moderatore / analista / programmatore
+* **Andrea Grandieri**:  vice / moderatore / analista / programmatore
 * **Mirko Brambilla**:   moderatore / analista / programmatore
 
 ***
