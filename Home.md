@@ -7,11 +7,11 @@
 
 ***
 ## Il nostro progetto:
-Consiste nella realizzazione di un videogioco dallo stile vintage come **Snake**, **Tennis** oppure per rimanere in ambito più moderno **Geometry Dash** per capirci simile al gioco al quale si può accedere aprendo Google Chrome senza connessione ad Internet. Il tutto verrebbe realizzato tramite Arduino oppure Raspberry Pi. Per quanto riguarda la grafica invece pensavamo di utilizzare come display una matrice di led 16x32 della Adafruit oppure un display OLED.  
+Consiste nella realizzazione di una console dallo stile retrò, che supporta l'emulazione di diversi giochi a **"8 bit"** come **Snake**, **Pong** oppure per rimanere in ambito più moderno **Geometry Dash** (simile al gioco al quale si può accedere aprendo Google Chrome senza connessione ad Internet). L'hardware viene realizzato tramite la scheda **Arduino Pro Micro** basato su ATmega32U4; il software viene implementato con l'utilizzo del linguaggio **C-Like** e con l'ausilio di librerie open source. Per quanto riguarda la grafica viene utilizzato un display OLED 128x64. Il case viene realizzato tramite software di modellazione e stampa 3D. 
 
 ***
 ## Scopo del progetto:
-Consiste nel realizzare una **console retrò portatile** con la possibilità di offrire diversi **giochi a "8 bit"**.
+Consiste nel realizzare una **console retrò portatile** con la possibilità di emulare diversi **giochi a "8 bit"**.
 
 ***
 ## Pianificazione:
