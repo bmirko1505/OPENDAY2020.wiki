@@ -7,11 +7,15 @@
 
 ***
 ## Il nostro progetto:
-Consiste nella realizzazione di una console dallo stile retrò, che supporta l'emulazione di diversi giochi a **"8 bit"** come **Snake**, **Pong** oppure per rimanere in ambito più moderno **Geometry Dash** (simile al gioco al quale si può accedere aprendo Google Chrome senza connessione ad Internet). L'hardware viene realizzato tramite la scheda **Arduino Pro Micro** basato su ATmega32U4; il software viene implementato con l'utilizzo del linguaggio **C-Like** e con l'ausilio di librerie open source. Per quanto riguarda la grafica viene utilizzato un display OLED 128x64. Il case viene realizzato tramite software di modellazione e stampa 3D. 
+Consiste nella realizzazione di una console portatile dallo stile retrò, che supporta l'emulazione di diversi giochi a **"8 bit"** come **Snake**, **Pong** oppure per rimanere in ambito più moderno **Geometry Dash** (simile al gioco al quale si può accedere aprendo Google Chrome senza connessione ad Internet). L'hardware viene realizzato tramite la scheda **Arduino Pro Micro** basato su ATmega32U4; il software viene implementato con l'utilizzo del linguaggio **C-Like** e con l'ausilio di librerie open source. Per quanto riguarda la grafica viene utilizzato un display OLED 128x64. Il case viene realizzato tramite software di modellazione e stampa 3D. 
 
 ***
 ## Scopo del progetto:
-Consiste nel realizzare una **console retrò portatile** con la possibilità di emulare diversi **giochi a "8 bit"**.
+Il fine del progetto è quello di offrire una piattaforma di svago dallo stile quasi antiquato, in onore dei primi videogiochi ed è mirato agli appassionati di videogiochi di tutte le età.
+
+***
+## Prodotto finale:
+Il prodotto finale consiste in una console portatile con case stampato in 3D, stile GameBoy della Nintendo.
 
 ***
 ## Pianificazione:
