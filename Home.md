@@ -19,17 +19,80 @@ Il prodotto finale consiste in una console portatile con case stampato in 3D, st
 
 ***
 ## Pianificazione:
-* **Software**: Si utilizza il linguaggio di programmazione di Arduino, **C-like**.
-* **Hardware**: Scheda **Arduino Pro Micro**, **Display OLED 128x64**, Piezo speaker, 8 bottoni, Vano porta batterie AA e basetta millefori.
-* **Stampa 3D**: **Case** della console.
+### Case:
+**1)** Realizzazione dei modelli tramite software di modellazione 3D.
+
+**2)** Stampa di uno o più prototipi.
+
+**3)** Stampa del modello definitivo.
+
+**4)** Assemblaggio finale.
+
+### Hardware:
+**1)** Definizione delle schematiche.
+
+**2)** Recupero dell'elettronica necessaria.
+
+**3)** Realizzazione dei circuiti.
+
+**4)** Collaudo finale.
+
+### Software:
+**1)** Definizione delle classi e delle relazioni tra esse.
+
+**2)** Implementazione delle classi.
+
+**3)** Debug finale.
+
+### Generale:
+
+**1)** Stesura del manuale di istruzioni per l'utente.
 
 ***
-## Programmazione:
+## Software e strumenti di sviluppo:
+* Arduino IDE
+* Linguaggio C-Like
+* Librerie open source esterne
+
+***
+## Hardware necessario:
+* 1x Arduino Pro Micro
+* 1x OLED 128x64 SPI 
+* 6x Tactile push buttons 
+* 1x RGB Led (common anode) 
+* 1x piezo speaker (buzzer) 
+* 1x switch ON/OFF 
+* Basetta Millefori
+* 2x Batterie Cr2032
+* 1x Potenziometro duplex per la regolazione del volume
+* Pin femmina Arduino 
+
+***
+## Tempi e milestones:
 Si prevedono 3-4 ore alla settimana da dedicare a questo progetto.
+
+### Milestones:
+* Prototipo del case entro 19/10/2020
+* Case definitivo entro 26/10/2020
+* Definizione delle classi entro 26/10/2020
+* Implementazione delle classi entro 16/11/2020
+* Definizione delle schematiche entro 26/10/2020
+* Recupero dell'elettronica entro 26/10/2020
+* Realizzazione dei circuiti entro 16/11/2020
+* Software funzionante entro il 23/11/2020
+* Hardware funzionante entro il 23/11/2020
+* Assemblaggio console definito entro il 7/12/2020 
 
 ***
 ## Budget:
-Si prevede un costo di circa 40€.
+* Arduino Pro Micro 19,59€ 
+* OLED 128x64 SPI 9,99€
+* Millefori ~4€ 
+* Potenziometro duplex ~2€ 
+* Batteria Cr2032 3€
+* Pin femmina Arduino 3€  
+
+**TOTALE: 41,58€** 
 
 ***
 ## Organizzazione:
