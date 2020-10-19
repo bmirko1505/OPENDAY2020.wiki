@@ -72,7 +72,7 @@ Il prodotto finale consiste in una console portatile con case stampato in 3D, st
 Si prevedono 3-4 ore alla settimana da dedicare a questo progetto.
 
 ### Milestones:
-* Prototipo del case entro 19/10/2020
+* ✓ Prototipo del case entro 19/10/2020
 * Case definitivo entro 26/10/2020
 * Definizione delle classi entro 26/10/2020
 * Implementazione delle classi entro 16/11/2020
