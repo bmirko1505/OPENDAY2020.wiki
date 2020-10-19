@@ -85,14 +85,14 @@ Si prevedono 3-4 ore alla settimana da dedicare a questo progetto.
 
 ***
 ## Budget:
-* Arduino Pro Micro 19,59€ 
+* Arduino Pro Micro 9,99€ 
 * OLED 128x64 SPI 9,99€
 * Millefori ~4€ 
 * Potenziometro duplex ~2€ 
 * Batteria Cr2032 3€
 * Pin femmina Arduino 3€  
 
-**TOTALE: 41,58€** 
+**TOTALE: 31,98€** 
 
 ***
 ## Organizzazione:
