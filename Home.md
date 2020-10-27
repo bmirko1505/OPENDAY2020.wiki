@@ -81,7 +81,7 @@ Si prevedono 3-4 ore alla settimana da dedicare a questo progetto.
 * Realizzazione dei circuiti entro 16/11/2020
 * Software funzionante entro il 23/11/2020
 * Hardware funzionante entro il 23/11/2020
-* Assemblaggio console definito entro il 7/12/2020 
+* Assemblaggio console definitivo entro il 7/12/2020 
 
 ***
 ## Budget:
